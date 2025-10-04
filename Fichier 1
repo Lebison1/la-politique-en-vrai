@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La politique en Vrai</title>
+  <style>
+    /* ---- RESET ---- */
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+
+    body {
+      background: #121212;
+      color: #f0f0f0;
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%;
+      background: linear-gradient(90deg, #7b2ff7, #f107a3);
+      padding: 10px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 1000;
+    }
+
+    header img {
+      height: 40px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav a:hover { opacity: 0.7; }
+
+    .lang-toggle {
+      background: #fff;
+      color: #121212;
+      border: none;
+      padding: 5px 10px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    section {
+      min-height: 100vh;
+      padding: 100px 20px 50px;
+    }
+
+    h1, h2 {
+      color: #f107a3;
+      margin-bottom: 15px;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+    }
+
+    footer {
+      background: #1e1e1e;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9em;
+      color: #ccc;
+    }
+
+    form input, form textarea, form button {
+      display: block;
+      width: 100%;
+      margin: 10px 0;
+      padding: 10px;
+      border: none;
+      border-radius: 5px;
+    }
+
+    form button {
+      background: linear-gradient(90deg, #7b2ff7, #f107a3);
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    form button:hover { opacity: 0.8; }
+  </style>
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <img src="logo.png" alt="Logo La politique en Vrai"> <!-- Mets ton logo ici -->
+    <nav>
+      <ul>
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#histoire">Histoire</a></li>
+        <li><a href="#decryptage">Décryptage</a></li>
+        <li><a href="#actus">Actus</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <button class="lang-toggle" onclick="toggleLang()">EN</button>
+  </header>
+
+  <!-- ACCUEIL -->
+  <section id="accueil">
+    <div class="container">
+      <h1 class="fr">Bienvenue sur <strong>La politique en Vrai</strong></h1>
+      <h1 class="en" style="display:none;">Welcome to <strong>Politics Made Simple</strong></h1>
+
+      <p class="fr">Un site qui décrypte la politique, sans jargon, pour les jeunes et tous ceux qui veulent comprendre le monde qui nous entoure.</p>
+      <p class="en" style="display:none;">A site that breaks down politics, without jargon, for young people and anyone who wants to understand the world around us.</p>
+    </div>
+  </section>
+
+  <!-- HISTOIRE -->
+  <section id="histoire">
+    <div class="container">
+      <h2 class="fr">L’Histoire de la politique</h2>
+      <h2 class="en" style="display:none;">The History of Politics</h2>
+
+      <p class="fr">La politique existe depuis l’Antiquité, quand les citoyens d’Athènes débattaient sur l’avenir de leur cité. Au fil des siècles, elle a évolué : monarchies, révolutions, républiques. Aujourd’hui encore, comprendre son histoire permet de mieux saisir les enjeux actuels.</p>
+      <p class="en" style="display:none;">Politics has existed since Antiquity, when Athenian citizens debated the future of their city. Over the centuries, it evolved: monarchies, revolutions, republics. Even today, understanding its history helps us better grasp current issues.</p>
+    </div>
+  </section>
+
+  <!-- DECRYPTAGE -->
+  <section id="decryptage">
+    <div class="container">
+      <h2 class="fr">Décryptage</h2>
+      <h2 class="en" style="display:none;">Decoding Politics</h2>
+
+      <p class="fr">Les institutions, les lois, les élections… pas toujours facile à suivre ! Ici, on t’explique simplement : comment ça marche, qui décide, et pourquoi ça compte pour toi.</p>
+      <p class="en" style="display:none;">Institutions, laws, elections... not always easy to follow! Here, we explain simply: how it works, who decides, and why it matters to you.</p>
+    </div>
+  </section>
+
+  <!-- ACTUS -->
+  <section id="actus">
+    <div class="container">
+      <h2 class="fr">Actus</h2>
+      <h2 class="en" style="display:none;">News</h2>
+
+      <p class="fr">Retrouve ici l’actualité politique expliquée sans prise de tête : les débats, les décisions et leurs impacts sur notre quotidien.</p>
+      <p class="en" style="display:none;">Find here political news explained clearly: debates, decisions, and their impact on our daily lives.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <h2 class="fr">Contact</h2>
+      <h2 class="en" style="display:none;">Contact</h2>
+
+      <p class="fr">Une question ? Une idée ? N’hésite pas à nous écrire :</p>
+      <p class="en" style="display:none;">A question? An idea? Feel free to write to us:</p>
+
+      <form>
+        <input type="text" placeholder="Nom / Name">
+        <input type="email" placeholder="Email">
+        <textarea rows="5" placeholder="Message"></textarea>
+        <button type="submit">Envoyer</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p class="fr">© 2025 La politique en Vrai - Tous droits réservés</p>
+    <p class="en" style="display:none;">© 2025 Politics Made Simple - All rights reserved</p>
+  </footer>
+
+  <!-- SCRIPT -->
+  <script>
+    function toggleLang() {
+      const fr = document.querySelectorAll(".fr");
+      const en = document.querySelectorAll(".en");
+      const btn = document.querySelector(".lang-toggle");
+
+      if (btn.textContent === "EN") {
+        fr.forEach(el => el.style.display = "none");
+        en.forEach(el => el.style.display = "block");
+        btn.textContent = "FR";
+      } else {
+        fr.forEach(el => el.style.display = "block");
+        en.forEach(el => el.style.display = "none");
+        btn.textContent = "EN";
+      }
+    }
+  </script>
+</body>
+</html>
